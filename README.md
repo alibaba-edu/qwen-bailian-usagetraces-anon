@@ -18,6 +18,8 @@ The traces in this repository represent different usage scenarios:
 
 ## 🔥 What’s New
 
+- **More Traces Coming Soon**
+  More production traces will be released soon. Stay tuned!
 - **New Thinking Trace**
   Captures long-form reasoning workloads with **long output lengths**.
 - **New Coder Trace**
@@ -46,10 +48,15 @@ key workload characteristics collected:
 - **Structured Format**: JSON Lines with schema documentation
 - **Apache 2.0 Licensed**: Permissive open-source license for commercial use
 
+## Works Using This Dataset
+
 For insights drawn from this dataset and techniques validated with it,
 please refer to our works:
 - [Optimizing KVCache cache design. (KVCache@ATC'25)](https://arxiv.org/abs/2506.02634)
 - [Simple yet effective LLM scheduling. (LMetric@OSDI'26)](https://arxiv.org/abs/2603.15202)
+- [Balanced session-centric agent scheduling without session IDs. (SMetric@NSDI'27)](https://arxiv.org/abs/2607.08565)
+
+For a broader list of papers that use these traces for analysis or evaluation, see [docs/papers-using-this-dataset.md](./docs/papers-using-this-dataset.md).
 
 ## Data Specification of the Traces 
 
