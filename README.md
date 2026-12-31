@@ -22,7 +22,7 @@ including caching, batching, scheduling, and end-to-end inference optimization.
 
 ## Overview
 
-The dataset includes anonymized KV cache traces collected over windows of at least two hours.
+The dataset includes anonymized LLM usage traces collected over windows of at least two hours.
 You can use these traces to evaluate LLM serving systems under realistic workloads
 and study the following characteristics:
 
