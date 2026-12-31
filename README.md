@@ -24,7 +24,7 @@ including caching, batching, scheduling, and end-to-end inference optimization.
 
 The dataset includes anonymized LLM usage traces collected over windows of at least two hours.
 You can use these traces to evaluate LLM serving systems under realistic workloads
-and study the following characteristics:
+and study a wide range of workload characteristics, including:
 
 - Temporal distribution of requests;
 - Input/output token length;
