@@ -7,7 +7,8 @@ including caching, batching, scheduling, and end-to-end inference optimization.
 
 ## 🔥 News
 
-- **[2026.01]** Released the [**Thinking**](./qwen_thinking_blksz_16.jsonl) and [**Coder**](./qwen_coder_blksz_16.jsonl) traces for long-form reasoning and code generation.
+- **[Coming soon]** We’ll release a new trace capturing recent agentic workloads.
+- **[2026.01]** Released the [**Thinking**](./qwen_thinking_blksz_16.jsonl) trace for long-form reasoning and an early [**Coder**](./qwen_coder_blksz_16.jsonl) trace for code generation.
 - **[2025.12]** Introduced our open-source [**Trace Replayer**](https://github.com/blitz-serving/trace-replayer) for end-to-end LLM serving benchmarks.
 
 ## 📊 Available Traces
@@ -21,7 +22,7 @@ including caching, batching, scheduling, and end-to-end inference optimization.
 
 ## Overview
 
-The dataset includes anonymized KV cache traces sampled over two-hour windows.
+The dataset includes anonymized KV cache traces collected over windows of at least two hours.
 You can use these traces to evaluate LLM serving systems under realistic workloads
 and study the following characteristics:
 
