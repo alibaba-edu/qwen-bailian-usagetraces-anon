@@ -1,40 +1,29 @@
 # Qwen-Bailian Anonymous Dataset
 
 This repository provides **anonymized, production-derived LLM usage traces**
-collected from a **Qwen model serving cluster on Aliyun Bailian**.
-The dataset is designed for **trace-driven evaluation of LLM serving systems**,
+collected from **Qwen model serving clusters on Aliyun Bailian**.
+The dataset supports **trace-driven research on LLM serving systems and beyond**,
 including caching, batching, scheduling, and end-to-end inference optimization.
 
-The traces in this repository represent different usage scenarios:
+## 🔥 News
 
-| **Scenario**       | **Description**                 | **Trace File**                                                   |
-| ------------------ | ------------------------------- | ---------------------------------------------------------------- |
-| **To-C Trace**     | Chat-style interactive services | [`qwen_traceA_blksz_16.jsonl`](./qwen_traceA_blksz_16.jsonl)     |
-| **To-B Trace**     | API-driven task automation      | [`qwen_traceB_blksz_16.jsonl`](./qwen_traceB_blksz_16.jsonl)     |
-| **Thinking Trace** | Reasoning-intensive chat        | [`qwen_thinking_blksz_16.jsonl`](./qwen_thinking_blksz_16.jsonl) |
-| **Coder Trace**    | Code generation                 | [`qwen_coder_blksz_16.jsonl`](./qwen_coder_blksz_16.jsonl)       |
+- **[2026.01]** Released the [**Thinking**](./qwen_thinking_blksz_16.jsonl) and [**Coder**](./qwen_coder_blksz_16.jsonl) traces for long-form reasoning and code generation.
+- **[2025.12]** Introduced our open-source [**Trace Replayer**](https://github.com/blitz-serving/trace-replayer) for end-to-end LLM serving benchmarks.
 
----
+## 📊 Available Traces
 
-## 🔥 What’s New
-
-- **More Traces Coming Soon**
-  More production traces will be released soon. Stay tuned!
-- **New Thinking Trace**
-  Captures long-form reasoning workloads with **long output lengths**.
-- **New Coder Trace**
-  Represents code-generation and interactive programming workloads.
-- **Official Trace Replayer**
-  We open-sourced a **high-fidelity, timestamp-faithful trace replayer** for end-to-end benchmarking:  
-  👉 [https://github.com/blitz-serving/trace-replayer](https://github.com/blitz-serving/trace-replayer)
+| Scenario           | Description                     | Clusters | Trace File                                                       |
+| ------------------ | ------------------------------- | -------- | ---------------------------------------------------------------- |
+| **To-C Trace**     | Chat-style interactive services | Single   | [`qwen_traceA_blksz_16.jsonl`](./qwen_traceA_blksz_16.jsonl)     |
+| **To-B Trace**     | API-driven task automation      | Single   | [`qwen_traceB_blksz_16.jsonl`](./qwen_traceB_blksz_16.jsonl)     |
+| **Thinking Trace** | Long-form reasoning             | Single   | [`qwen_thinking_blksz_16.jsonl`](./qwen_thinking_blksz_16.jsonl) |
+| **Coder Trace**    | Code generation                 | Single   | [`qwen_coder_blksz_16.jsonl`](./qwen_coder_blksz_16.jsonl)       |
 
 ## Overview
 
-This dataset contains a two-hour sampled anonymized KVCache trace of requests sent to a single
-Qwen model serving cluster on **Aliyun Bailian**.
-It is used for validating design techniques for LLM serving systems
-as well as inspiring future usage with the following
-key workload characteristics collected:
+The dataset includes anonymized KV cache traces sampled over two-hour windows.
+You can use these traces to evaluate LLM serving systems under realistic workloads
+and study the following characteristics:
 
 - Temporal distribution of requests;
 - Input/output token length;
